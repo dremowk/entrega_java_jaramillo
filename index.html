@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="/css/style.css" />
+    <title>Creador de items</title>
+  </head>
+  <body>
+    <h1>Gestor de Ítems</h1>
+
+    <button onclick="mostrarSeccion('crear')">Crear Ítems</button>
+    <button onclick="mostrarSeccion('mirar')">Mirar Ítems</button>
+    <button onclick="mostrarSeccion('eliminar')">Eliminar Ítems</button>
+
+    <!-- Sección Crear -->
+    <div id="crear" class="section">
+      <h2>Crear Nuevo Ítem</h2>
+      <input type="text" id="nombre" placeholder="Nombre del ítem" />
+      <input type="number" id="costo" placeholder="Costo del ítem" />
+      <button onclick="crearItem()">Guardar Ítem</button>
+    </div>
+
+    <!-- Sección Mirar -->
+    <div id="mirar" class="section">
+      <h2>Lista de Ítems</h2>
+      <div id="lista-mirar"></div>
+    </div>
+
+    <!-- Sección Eliminar -->
+    <div id="eliminar" class="section">
+      <h2>Eliminar Ítems</h2>
+      <div id="lista-eliminar"></div>
+    </div>
+    <script src="/js/main.js"></script>
+  </body>
+</html>
